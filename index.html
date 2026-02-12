@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Affordable Door steps Beauty Parlour</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Contact</a></li>
+                <li id="openModalBtn"><a href="#">View Service Charges</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="imageContainer">
+        <h1>Welcome to Affordable Beauty Parlour</h1>
+        <p>Your one-stop destination for all your beauty needs at affordable prices</p>
+
+        <div class="imgSlider">
+            <div class="slider-track">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.FQtb81tuJ3sfDomedZqVGQHaE8" class="slider-image">
+                <img src="https://tse4.mm.bing.net/th/id/OIP.q53ip6YuU0agQg3nLSm6RQHaE8" class="slider-image">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.-L2ntQ9mjNklLueLQgRUiAHaEK" class="slider-image">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.jvID3MrrpPMmyDE-zqXUMQHaE8" class="slider-image">
+            </div>
+        </div>
+    </section>
+
+
+    <div class="modal" id="myModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Our Service Charges</h2>
+            <ul style="list-style: none;">
+                <li>Eyebrow Shaping - ₹50</li>
+                <li>Facials and Skincare - ₹500</li>
+                <li>Clean-Up Services - ₹350-₹1250</li>
+                <li>Waxing - ₹300</li>
+            </ul>
+            <button id="closeBtn">Close</button>
+        </div>
+    </div>
+
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="serviceBox">
+
+            <div class="serviceItems">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.vAvIj9AZAuUx36LGKhtT9gHaE8?pid=Api&P=0&h=220"
+                    alt="Eyebrow Shaping" class="service-image">
+                <h3>Eyebrow Shaping</h3>
+                <p>Get perfectly shaped eyebrows that enhance your natural beauty.</p>
+            </div>
+
+            <div class="serviceItems">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.ClC6mmpAwsma6ZjSAQmWgQHaF7?pid=Api&P=0&h=220"
+                    alt="Clean-Up Services" class="service-image">
+                <h3>Clean-Up Services</h3>
+                <p>Get a complete clean-up service tailored to your skin type.</p>
+            </div>
+            <div class="serviceItems">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.8d3b-BD0JZqYu3z-4NRFfgHaE8?pid=Api&P=0&h=220"
+                    alt="Waxing and Threading" class="service-image">
+                <h3>Waxing and Threading</h3>
+                <p>Precision hair removal for smooth, long-lasting results.</p>
+            </div>
+            <div class="serviceItems">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.M8CFwYeuX58coYoB7gg6lgHaF7?pid=Api&P=0&h=220"
+                    alt="Facials and Skincare" class="service-image">
+                <h3>Facials and Skincare</h3>
+                <p>Rejuvenate your skin with our range of facials and skincare treatments.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="contact-info">
+        <h2>Contact Info</h2>
+        <p class="email"><a href="mailto:maheshwaritaleti101@gmail.com">Email: maheshwaritaleti101@gmail.com</a></p>
+        <p class="phone"><a href="tel:+919167443268">Phone: +91 9167443268</a></p>
+    </div>
+
+    <section id="contact">
+        <h2 style="text-align: center; padding-bottom: 50px;margin-top: 50px;">Book a Beautician Visit</h2>
+        <form id="contactForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" placeholder="Enter Your Name" required>
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" placeholder="Enter Phone Number Only" required>
+
+            <label for="address">Address:</label>
+            <textarea id="address" placeholder="Enter your address with prefer Date and Time" required></textarea>
+
+            <label for="service">Service Needed:</label>
+            <select id="serviceType" required>
+                <option value="Eyebrow Shaping">Eyebrow Shaping</option>
+                <option value="Facials and Skincare">Facials and Skincare</option>
+                <option value="Clean-Up Services">Clean-Up Services</option>
+                <option value="Waxing and Threading">Waxing and Threading</option>
+            </select>
+
+            <button type="submit">Submit & Send to WhatsApp</button>
+        </form>
+    </section>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Teja Munikrishna Geddam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
